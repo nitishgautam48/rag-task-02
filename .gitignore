@@ -1,0 +1,5 @@
+NCERT_RAG_DATA/
+*.pdf
+empty-test/
+empty_test/
+__pycache__/
